@@ -169,3 +169,7 @@ Unity, and reinstall from the dashboard.
 This is expected until you've clicked Install AdMob in the dashboard — the
 real implementation only compiles in once the SDK is actually installed.
 Every public method is a harmless no-op until then.
+
+## License
+
+This project is free and open source, released under the [MIT License](LICENSE). You're free to clone, modify, and use it however you like.
